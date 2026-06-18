@@ -1,0 +1,224 @@
+{
+  "cameras": [
+    {
+      "id": "cam-001",
+      "name": "Wyze Battery Cam Pro",
+      "price": 129.99,
+      "discount": 15,
+      "description": "Wire-free outdoor security camera with long battery life and color night vision.",
+      "image": "/src/assets/images/Wyze Battery Cam Pro.png",
+      "variants": [
+        {
+          "id": "cam-001-black",
+          "name": "Black",
+          "color": "black",
+          "stock": 12,
+          "image": "/src/assets/images/pro-black.png"
+        },
+        {
+          "id": "cam-001-white",
+          "name": "White",
+          "color": "white",
+          "stock": 8,
+          "image": "/src/assets/images/pro-white.png"
+        }
+      ]
+    },
+    {
+      "id": "cam-002",
+      "name": "Wyze Cam Floodlight v2",
+      "price": 99.99,
+      "discount": 10,
+      "description": "Outdoor floodlight camera with bright lighting and motion-triggered security coverage.",
+      "image": "/src/assets/images/Wyze Cam Floodlight v2.png",
+      "variants": [
+        {
+          "id": "cam-002-black",
+          "name": "Black",
+          "color": "black",
+          "stock": 10,
+          "image": "/src/assets/images/v2-black.png"
+        },
+        {
+          "id": "cam-002-white",
+          "name": "White",
+          "color": "white",
+          "stock": 15,
+          "image": "/src/assets/images/v2-white.png"
+        }
+      ]
+    },
+    {
+      "id": "cam-003",
+      "name": "Wyze Cam Pan v3",
+      "price": 79.99,
+      "discount": 12,
+      "description": "Pan-and-tilt smart camera built for flexible indoor and outdoor monitoring.",
+      "image": "/src/assets/images/Wyze Cam Pan v3.png",
+      "variants": [
+        {
+          "id": "cam-003-black",
+          "name": "Black",
+          "color": "black",
+          "stock": 11,
+          "image": "/src/assets/images/v3-black.png"
+        },
+        {
+          "id": "cam-003-white",
+          "name": "White",
+          "color": "white",
+          "stock": 9,
+          "image": "/src/assets/images/v3-white.png"
+        }
+      ]
+    },
+    {
+      "id": "cam-004",
+      "name": "Wyze Cam v4",
+      "price": 59.99,
+      "discount": 8,
+      "description": "Compact smart camera with crisp video, spotlight, and multiple finish options.",
+      "image": "/src/assets/images/Wyze Cam v4.png",
+      "variants": [
+        {
+          "id": "cam-004-black",
+          "name": "Black",
+          "color": "black",
+          "stock": 14,
+          "image": "/src/assets/images/v4-black.png"
+        },
+        {
+          "id": "cam-004-gray",
+          "name": "Gray",
+          "color": "gray",
+          "stock": 7,
+          "image": "/src/assets/images/v4-grey.png"
+        },
+        {
+          "id": "cam-004-white",
+          "name": "White",
+          "color": "white",
+          "stock": 13,
+          "image": "/src/assets/images/v4-white.png"
+        }
+      ]
+    },
+    {
+      "id": "cam-005",
+      "name": "Wyze Duo Cam Doorbell",
+      "price": 94.99,
+      "discount": 6,
+      "description": "Dual-camera smart doorbell for full front-door coverage and package visibility.",
+      "image": "/src/assets/images/Wyze Duo Cam Doorbell.png",
+      "variants": [
+        {
+          "id": "cam-005-black",
+          "name": "Black",
+          "color": "black",
+          "stock": 10,
+          "image": "/src/assets/images/Wyze Duo Cam Doorbell.png"
+        }
+      ]
+    }
+  ],
+  "sensors": [
+    {
+      "id": "sen-001",
+      "name": "Door Sensor",
+      "price": 24.99,
+      "discount": 5,
+      "description": "Detects door open and close activity in real time.",
+      "image": "/src/assets/hero.png",
+      "variants": [
+        {
+          "id": "sen-001-white",
+          "name": "White",
+          "color": "white",
+          "stock": 25
+        }
+      ]
+    },
+    {
+      "id": "sen-002",
+      "name": "Motion Sensor",
+      "price": 34.99,
+      "discount": 8,
+      "description": "Wide-angle motion detection for rooms, hallways, and entry points.",
+      "image": "/src/assets/hero.png",
+      "variants": [
+        {
+          "id": "sen-002-white",
+          "name": "White",
+          "color": "white",
+          "stock": 18
+        }
+      ]
+    },
+    {
+      "id": "sen-003",
+      "name": "Window Sensor",
+      "price": 21.99,
+      "discount": 0,
+      "description": "Slim sensor for window security and instant status updates.",
+      "image": "/src/assets/hero.png",
+      "variants": [
+        {
+          "id": "sen-003-white",
+          "name": "White",
+          "color": "white",
+          "stock": 20
+        }
+      ]
+    }
+  ],
+  "accessories": [
+    {
+      "id": "acc-001",
+      "name": "Wall Mount Kit",
+      "price": 19.99,
+      "discount": 0,
+      "description": "Adjustable mount kit for flexible camera placement.",
+      "image": "/src/assets/hero.png",
+      "variants": [
+        {
+          "id": "acc-001-standard",
+          "name": "Standard",
+          "color": "silver",
+          "stock": 30
+        }
+      ]
+    },
+    {
+      "id": "acc-002",
+      "name": "Rechargeable Battery Pack",
+      "price": 39.99,
+      "discount": 12,
+      "description": "Long-lasting backup battery for compatible security devices.",
+      "image": "/src/assets/hero.png",
+      "variants": [
+        {
+          "id": "acc-002-standard",
+          "name": "Standard",
+          "color": "black",
+          "stock": 14
+        }
+      ]
+    },
+    {
+      "id": "acc-003",
+      "name": "Solar Charging Panel",
+      "price": 49.99,
+      "discount": 7,
+      "description": "Continuous outdoor charging solution for select cameras.",
+      "image": "/src/assets/hero.png",
+      "variants": [
+        {
+          "id": "acc-003-standard",
+          "name": "Standard",
+          "color": "black",
+          "stock": 9
+        }
+      ]
+    }
+  ]
+}
