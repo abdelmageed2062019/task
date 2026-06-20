@@ -1,73 +1,35 @@
-# React + TypeScript + Vite
+# Security System Bundle Builder
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A single-page React app for configuring a security system bundle — choose cameras, a plan, sensors, and accessories, then review and save.
 
-Currently, two official plugins are available:
+## Getting started
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Open the URL printed in the terminal (default `http://localhost:5173`).
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Commands
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+| Command | Description |
+|---------|-------------|
+| `npm run dev` | Start Vite dev server |
+| `npm run build` | Type-check (`tsc -b`) + production build (`vite build`) |
+| `npm run preview` | Serve production build locally |
+| `npm run lint` | Run ESLint (flat config) |
+
+## Decisions & tradeoffs
+
+- **Single-open accordion changed to multi-open** late in development. The state type changes from `openStep: StepId` to `openSteps: StepId[]` and a `migrateState` function handles old localStorage data.
+- **Persistence is automatic.** Every state change writes to `localStorage` under `bundle-builder-state`. No explicit save button needed, but a "Save my system for later" button stamps a `savedAt` timestamp for user feedback.
+- **No test framework.** The project has no test infrastructure. All verification is manual via `npm run build`.
+- **Font:** Gilroy (Light 300 only) loaded from CDN. Heavier weights faux-render in the browser.
+- **Tailwind v4** uses `@import "tailwindcss"` and `@theme` blocks — no `tailwind.config.*` file.
+- **Brand color** (`#4E2FD2`) defined as `--color-brand` in the `@theme` block and reused throughout.
+
+## Unfinished
+
+- No server-side persistence or authentication.
+- Multi-open accordion was not part of the original design; the "Expand all / Collapse all" UI was removed but the `setOpenSteps` context function remains wired (unused) in case it's needed later.
